@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alarm Clock</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="container">
+        <h1>Alarm Clock</h1>
+
+        <div id="clock">00:00:00</div>
+
+        <div class="set-alarm">
+            <input type="time" id="alarmTime" />
+            <button onclick="setAlarm()">Set Alarm</button>
+        </div>
+
+        <h3>Alarm List:</h3>
+        <ul id="alarmList"></ul>
+    </div>
+
+    <audio id="alarmSound" src="https://actions.google.com/sounds/v1/alarms/alarm_clock.ogg"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
